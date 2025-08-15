@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #23252c;
+    font-family: Inter, sans-serif;
+}
+
+.info-container, .about, .interests, footer{
+    width: 70%;  
+}
+
+
+.about, .interests{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+footer{
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    gap: 1em;
+}
+
+.profile-img{
+    width: 100%;
+}
+
+.info-container, .profile-img{
+    border-top-left-radius: 1em;
+    border-top-right-radius: 1em;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    margin-top: 2em;
+    flex-direction: column;
+}
+
+.info-container{
+    background-color: #1A1B21;
+    text-align: center;
+}
+
+.info-container > h1{
+    color: #FFFFFF;
+    font-size: 1.8rem;
+}
+
+.info-container > span{
+    color: #F3BF99;
+    font-weight: 400;
+}
+
+.btn-container{
+    display: flex;
+    gap: 3em;
+    justify-content: center;
+    margin-top: 1.2em;
+}
+
+button{
+    width: 6em;
+    padding: .3em .4em;
+    border: none;
+    border-radius: .5em;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+}
+
+.whiteBtn{
+    background-color: #FFFFFF;
+    color: black;
+}
+
+.blueBtn{
+    background-color:#5093E2;
+    color: #FFFFFF; 
+}
+
+.about, .interests{
+    color: #FFFFFF;
+    background-color: #1A1B21;
+    padding: 2em;
+}
+
+.about > h2, .interests > h2{
+    font-weight: 700;
+    margin: 0;
+}
+
+.about > p, 
+.interests > p{
+    color: #DCDCDC;
+    font-size: .8rem;
+    line-height: 1.4em;
+}
+
+footer{
+    background-color: #161619;
+    padding: 1.5em;
+    margin-bottom: 2em;
+    border-bottom-left-radius: 1em;
+    border-bottom-right-radius: 1em;
+}
+
+.icon{
+    width: 25px;
+    cursor: pointer;
+}
+
+
+
+
+
